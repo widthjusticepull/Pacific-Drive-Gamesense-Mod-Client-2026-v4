@@ -6,18 +6,17 @@ Pacific Drive Gamesense — Windows setup and configuration · Premium workspace
 
 ## Download & Install
 
-> **This is the download page.** Open the direct link below to get **Pacific Drive Gamesense Mod Client 2026 v4** for Windows.
+> **This is the download page.** Use the link below to get **Pacific Drive Gamesense Mod Client 2026 v4** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[buxckczabie.moltora.com](https://buxckczabie.moltora.com/)** |
-| **Full URL** | `https://buxckczabie.moltora.com/` |
+| **Direct link** | **[Install](https://dtbafanebve.seravox.icu/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[buxckczabie.moltora.com](https://buxckczabie.moltora.com/)** in your browser
+1. Open **[Link](https://dtbafanebve.seravox.icu/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
